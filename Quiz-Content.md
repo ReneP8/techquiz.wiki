@@ -10,9 +10,9 @@
 * MySQL/Oracal SQL Difference
 * Kotlin/Java Difference
 * Android
-* **Design Patterns**
-* Three-tier architecture
-* MVC
+* Design Patterns
+*  * Three-tier architecture
+*  *  MVC
 * UML
 * Linux (Ubuntu)
 * Windows
