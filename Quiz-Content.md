@@ -16,6 +16,6 @@
 * Linux (Ubuntu)
 * Windows
 * TCP/IP (IP4/IP6)
-* GitHub/GitLab
+* GitHub/GitLab 
 * Docker
 * VirtualBox
