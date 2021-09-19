@@ -15,4 +15,4 @@
 * UML
 * Linux (Ubuntu)
 * Windows
-* TCP/IP
+* TCP/IP (IP4/IP6)
