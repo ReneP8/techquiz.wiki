@@ -11,3 +11,5 @@
 * MySQL/Oracal SQL Difference
 * Kotlin/Java Difference
 * Android
+* Design Patterns
+* UML
