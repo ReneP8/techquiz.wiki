@@ -13,3 +13,5 @@
 * Android
 * Design Patterns
 * UML
+* Linux (Ubuntu)
+* Windows
