@@ -9,5 +9,8 @@ Techquiz will include the following features:
 * Random Game
 * Play against bot
 * Play against other players
-* 
+* Creating new questions
+* Rolesystem
+* Ranking for best players
+* Different Game Modes (1v1,...)
 
