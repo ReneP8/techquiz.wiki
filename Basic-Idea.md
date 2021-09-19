@@ -8,4 +8,6 @@ Techquiz will include the following features:
 * Register
 * Random Game
 * Play against bot
+* Play against other players
+* 
 
