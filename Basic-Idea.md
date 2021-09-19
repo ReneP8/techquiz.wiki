@@ -14,3 +14,10 @@ Techquiz will include the following features:
 * Ranking for best players
 * Different Game Modes (1v1,...)
 
+1v1 Game mode
+* 1 Player vs 1 Player
+* round based
+* choosing category
+* player wins round when faster or he is correct
+* 5-10 rounds per match
+
