@@ -1,7 +1,11 @@
 # Topics
 
-*     HTML4/HTML5 Changes
-*     JavaScript/TypeScript Difference
-*     Python
-*     PHP
-*     Java EE
+* HTML4/HTML5 Changes
+* JavaScript/TypeScript Difference
+* Python
+* PHP
+* Java EE
+* Three-tier architecture
+* MVC
+* NoSQL
+* MySQL/Oracal SQL Difference
