@@ -1,17 +1,18 @@
 # Topics
 
+
 * HTML4/HTML5 Changes
 * JavaScript/TypeScript Difference
 * Python
 * PHP
 * Java EE
-* Three-tier architecture
-* MVC
 * NoSQL
 * MySQL/Oracal SQL Difference
 * Kotlin/Java Difference
 * Android
-* Design Patterns
+* **Design Patterns**
+* Three-tier architecture
+* MVC
 * UML
 * Linux (Ubuntu)
 * Windows
