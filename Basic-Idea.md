@@ -4,25 +4,25 @@ Techquiz is a web based quiz app based on the topics science and technology.
 
 Techquiz will include the following features:
 
-##Authentication
+## Authentication
 * Login (JWT, Google)
 * Register
 
-##Game modes
+## Game modes
 * Random Game
 * Play against bot
 * Play against other players
 * Different Game Modes (1v1,...)
 
-##Moderator features
+## Moderator features
 * Creating new questions via form
 * Import from different apis
 
-##Rolesystem
+## Rolesystem
 * Moderator
 * Player/User
 
-##Other features
+## Other features
 * Ranking for best players
 
 1v1 Game mode
